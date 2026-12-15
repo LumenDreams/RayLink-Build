@@ -28,7 +28,7 @@
 
 <br>
 
-- **One tap to connect.** Add servers from a link, a QR code or a subscription: VLESS (REALITY too), VMess, Trojan, Shadowsocks and SOCKS.
+- **One tap to connect.** Add servers from a link, a QR code or a subscription: VLESS (REALITY too), VMess, Trojan, Hysteria2, Shadowsocks and SOCKS.
 - **Your whole device, protected.** Send everything through RayLink, or only the apps that use the system proxy.
 - **Kill switch.** Blocks your traffic if the connection drops.
 - **Smart routing.** Automatic, Global, or your own rules.
@@ -37,7 +37,7 @@
 
 ## Downloads
 
-**RayLink 1.0.11** (build 57) · every file with its checksum is on the [release page](https://github.com/LumenDreams/RayLink-Build/releases/latest)
+**RayLink 1.0.12** (build 58) · every file with its checksum is on the [release page](https://github.com/LumenDreams/RayLink-Build/releases/latest)
 
 | Platform | Your device | Download | Size |
 | :-- | :-- | :-- | --: |
@@ -47,7 +47,7 @@
 | **Android** 7.0 or later | Phones and tablets | [APK](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-android.apk) | 54.9 MB |
 | **Linux** | Ubuntu 22.04+, Debian 12+, Linux Mint 21+ | [.deb](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.deb) | 21.4 MB |
 | | Fedora, RHEL 9 and compatible | [.rpm](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.rpm) | 31.2 MB |
-| | Other distributions | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.AppImage) | 28.3 MB |
+| | Other distributions | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.AppImage) | 28.4 MB |
 | **Linux on ARM** | Ubuntu 22.04+, Debian 12+, Raspberry Pi OS (64-bit) | [.deb](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.deb) | 19.3 MB |
 | | Fedora, RHEL 9 and compatible | [.rpm](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.rpm) | 29.6 MB |
 | | Other distributions | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.AppImage) | 26.7 MB |

@@ -30,7 +30,7 @@
 
 <br>
 
-- **اتصال با یک لمس.** سرورها را از لینک، کد QR یا اشتراک اضافه کنید. پروتکل‌ها: `VLESS` · `REALITY` · `VMess` · `Trojan` · `Shadowsocks` · `SOCKS`
+- **اتصال با یک لمس.** سرورها را از لینک، کد QR یا اشتراک اضافه کنید. پروتکل‌ها: `VLESS` · `REALITY` · `VMess` · `Trojan` · `Hysteria2` · `Shadowsocks` · `SOCKS`
 - **محافظت از کل دستگاه.** همه‌ی ترافیک را از RayLink عبور دهید، یا فقط برنامه‌هایی را که از پراکسی سیستم استفاده می‌کنند.
 - **کلید قطع اضطراری.** اگر اتصال قطع شود، جلوی عبور ترافیک شما را می‌گیرد.
 - **مسیریابی هوشمند.** خودکار، جهانی یا با قوانین دلخواه خودتان.
@@ -39,7 +39,7 @@
 
 ## دانلود
 
-**نسخه‌ی ۱.۰.۱۱** (بیلد ۵۷) · همه‌ی فایل‌ها همراه با چک‌سام در [صفحه‌ی انتشار](https://github.com/LumenDreams/RayLink-Build/releases/latest) هستند.
+**نسخه‌ی ۱.۰.۱۲** (بیلد ۵۸) · همه‌ی فایل‌ها همراه با چک‌سام در [صفحه‌ی انتشار](https://github.com/LumenDreams/RayLink-Build/releases/latest) هستند.
 
 | سیستم‌عامل | دستگاه شما | دانلود | حجم |
 | :-- | :-- | :-- | :-- |
@@ -49,7 +49,7 @@
 | **اندروید** ۷٫۰ به بعد | گوشی و تبلت | [APK](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-android.apk) | ۵۴٫۹ مگابایت |
 | **لینوکس** | Ubuntu 22.04، Debian 12، Linux Mint 21 و نسخه‌های جدیدتر | [.deb](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.deb) | ۲۱٫۴ مگابایت |
 | | Fedora، RHEL 9 و توزیع‌های سازگار | [.rpm](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.rpm) | ۳۱٫۲ مگابایت |
-| | سایر توزیع‌ها | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.AppImage) | ۲۸٫۳ مگابایت |
+| | سایر توزیع‌ها | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-x64.AppImage) | ۲۸٫۴ مگابایت |
 | **لینوکس روی ARM** | Ubuntu 22.04، Debian 12 و Raspberry Pi OS (نسخه‌ی ۶۴ بیتی) | [.deb](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.deb) | ۱۹٫۳ مگابایت |
 | | Fedora، RHEL 9 و توزیع‌های سازگار | [.rpm](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.rpm) | ۲۹٫۶ مگابایت |
 | | سایر توزیع‌ها | [AppImage](https://github.com/LumenDreams/RayLink-Build/releases/latest/download/RayLink-linux-arm64.AppImage) | ۲۶٫۷ مگابایت |
